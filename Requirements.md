@@ -1,4 +1,4 @@
-****Task requirements****
+# Task requirements
 The users can go to a branch to cash in and/or cash out from their bank account. Several currencies are supported. There are also commission fees for both cash in and cash out.
 
 ****Commission Fees****
